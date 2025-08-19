@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Application Form</title>
+  <style>
+    body {
+      background-color: #005566;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    form {
+      width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-decoration: underline;
+    }
+    label {
+      display: inline-block;
+      width: 150px;
+      margin-top: 10px;
+    }
+    input, select {
+      padding: 5px;
+      margin-top: 8px;
+    }
+    .row {
+      margin-bottom: 15px;
+    }
+    .btn {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .submit-btn {
+      background-color: orange;
+    }
+    .reset-btn {
+      background-color: red;
+    }
+    .submit-btn:hover {
+      background-color: darkorange;
+    }
+    .reset-btn:hover {
+      background-color: darkred;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Application Form</h2>
+
+    <div class="row">
+      <label>First Name:</label>
+      <input type="text" required>
+      <label>Last Name:</label>
+      <input type="text" required>
+    </div>
+
+    <div class="row">
+      <label>Date of birth:</label>
+      <input type="date">
+      <label>Age:</label>
+      <input type="number" min="18">
+    </div>
+
+    <div class="row">
+      <label>Gender:</label>
+      <select>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <label>Email Address:</label>
+      <input type="email" placeholder="enter email address">
+    </div>
+
+    <div class="row">
+      <label>Positions Available:</label>
+      <input type="radio" name="position"> Junior Developer
+      <input type="radio" name="position"> Mid-level Developer
+      <input type="radio" name="position"> Senior Developer
+    </div>
+
+    <div class="row">
+      <label>Programming Languages:</label>
+      <input type="checkbox"> Java
+      <input type="checkbox"> JavaScript
+      <input type="checkbox"> Python
+    </div>
+
+    <div class="row">
+      <label>Password:</label>
+      <input type="password">
+      <label>Confirm Password:</label>
+      <input type="password">
+    </div>
+
+    <center>
+      <input type="submit" value="Submit" class="btn submit-btn">
+      <input type="reset" value="Reset" class="btn reset-btn">
+    </center>
+  </form>
+</body>
+</html>
